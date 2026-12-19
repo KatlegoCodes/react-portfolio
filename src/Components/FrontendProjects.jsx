@@ -2,8 +2,8 @@ import React from "react";
 import { ExternalLink, Github } from "lucide-react";
 import image_1 from "../assets/frontend/design-5.png";
 import image_2 from "../assets/frontend/One-Piece.png";
-import image_3 from "../assets/frontend/tenzi-react.png";
-import image_4 from "../assets/frontend/design3.jpg";
+import image_3 from "../assets/frontend/dashboard.png";
+import image_4 from "../assets/frontend/drive-easy.png";
 
 export const frontendProjects = [
   {
@@ -32,26 +32,33 @@ export const frontendProjects = [
   },
   {
     id: 3,
-    title: "Tenzies Game",
+    title: "Football Analytics",
     description:
-      "A digital version of the classic Tenzies dice game, created using React and styled with Tailwind CSS. Players roll dice to match numbers and win by getting all dice to show the same number.",
+      "A comprehensive analytics platform for football enthusiasts, providing insights and data visualization tools for performance analysis and match statistics.",
     image: image_3,
-    category: "Frontend",
-    technologies: ["React", "Tailwind"],
-    liveUrl: "https://tenzies-alphazero.vercel.app",
-    githubUrl: "https://github.com/katlegoCodes/Tenzies",
+    category: "Full-stack",
+    technologies: [
+      "Next.js",
+      "PostgreSQL",
+      "Docker",
+      "TypeScript",
+      "React",
+      "Tailwind",
+    ],
+    liveUrl: "https://football-analytics-iota-rose.vercel.app/",
+    githubUrl: "https://github.com/katlegoCodes/football-analytics",
     featured: true,
   },
   {
     id: 4,
-    title: "StudioFlow",
+    title: "Drive Easy",
     description:
-      "A Django-based client and project management system designed for creative studios. It offers features like project tracking, client communication, and task management to streamline workflows and enhance collaboration.",
+      "A full-stack car rental app with AI-powered recommendations, online booking, and a personal dashboard for managing reservations",
     image: image_4,
-    category: "Backend",
-    technologies: ["Python", "Django", "Bootstrap"],
-    liveUrl: "https://studioflow-rnvm.onrender.com",
-    githubUrl: "https://github.com/katlegoCodes/studioflow",
+    category: "Frontend + Backend",
+    technologies: ["Next.js", "React", "PostgreSQL", "Prisma", "Tailwind"],
+    liveUrl: "https://car-hiring-app.vercel.app/",
+    githubUrl: "https://github.com/katlegoCodes/car-hiring-app",
     featured: true,
   },
 ];
@@ -63,7 +70,7 @@ export const FrontendProjects = () => {
     <section className="py-10 bg-background/50 rounded-2xl text-center">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-4xl md:text-6xl font-bold mb-4 dark:text-foreground mx-auto">
-          Frontend Development
+          Full-stack Development
         </h2>
         <p className="text-md md:text-2xl max-w-3xl mx-auto mb-16 text-muted-foreground">
           Interactive web applications and user interfaces built with modern

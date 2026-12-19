@@ -40,7 +40,7 @@ export const PortfolioSection = () => {
             }`}
           >
             <Code size={20} />
-            Frontend Development
+            Full-stack Development
           </button>
         </div>
       </div>
